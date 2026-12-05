@@ -14,7 +14,7 @@ Pet health insurance. I own two things that must not break:
 
 Every app gets a mascot, three languages and an install button. Come and play:
 
-<a href="https://rvlabs.app"><img src="https://rvlabs.app/assets/og.png" width="720" alt="RV Labs: small apps, big mascots"></a>
+<a href="https://rvlabs.app"><img src="https://rvlabs.app/assets/og.png?v=3" width="720" alt="RV Labs: small apps, big mascots"></a>
 
 ## 🧰 Stack I ship in
 
