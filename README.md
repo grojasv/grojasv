@@ -1,6 +1,6 @@
 ### 👋 Hola! I'm Guille
 
-🏖️ **Product Engineer** on an island (Mallorca). By day I keep pet insurance running. By night I build small apps with big mascots.
+🏖️ **AI Product Engineer** on an island (Mallorca). By day I keep pet insurance running. By night I build small apps with big mascots.
 
 ## 🐾 The day shift · [Barkibu](https://barkibu.com)
 
@@ -18,14 +18,18 @@ Every app gets a mascot, three languages and an install button. Come and play:
 
 ## 🧰 Stack I ship in
 
-`Flutter` `Dart` · `Kotlin` + AI agents on `anywhere`
+**Day:** `Flutter` `Dart` · `Kotlin` `Spring Boot` · `Rails`
+
+**Night:** plain `JavaScript`, no framework, no build step
+
+**Both:** AI agents on `anywhere`
 
 ## 🎲 Random dev fact generator
 
 - ☕ Coffee consumed today: `Math.random() * 10`
 - 🍦 Ice creams devoured: `Always > 0` (now with macros, thanks to the Heladero)
-- 🤖 Bugs fixed while I was on the beach: `14` (merged, zero human reviews, true story)
-- 🦒 Mascots shipped: `6`, and the twins insist they count as two
+- 🤖 Bugs fixed while I was on the beach: `14` (merged, zero human reviews, change failure rate still ~1%, true story)
+- 🦒 Mascots shipped: `8`, and the twins insist they count as two
 
 **💬 Ask me about Mobile, AI agents running production, or why every app needs a mascot.**
 
