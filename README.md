@@ -8,11 +8,7 @@ Pet health insurance. I own two things that must not break:
 
 - 💳 **The Barkibu Card.** Pet parents pay the vet with it, the insurance covers its part, the system charges back the rest and pays cashback. Kotlin + Spring Boot, with money on the line.
 
-- 🚨 **Production reliability.** Watched and repaired by **more than 30 AI agents**. The rule is the rollback: anything that can be rolled back, they ship on their own. They stop and call me when:
-  - a fix has several valid alternatives,
-  - it crosses into another team,
-  - it touches money,
-  - or it cannot be undone.
+- 🚨 **Production reliability.** Watched and repaired by **more than 30 AI agents**. They handle the routine fixes on their own and bring me the decisions that need a human.
 
 ## 🧪 The night shift · [RV Labs](https://rvlabs.app)
 
