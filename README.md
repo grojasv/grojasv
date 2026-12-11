@@ -34,7 +34,6 @@ The apps are built the same way I run production: agents do the work, inside wri
 
 - ☕ Coffee consumed today: `Math.random() * 10`
 - 🍦 Ice creams devoured: `Always > 0` (now with macros, thanks to the Heladero)
-- 🤖 Things my agents may not do alone: `4` (choose between alternatives, cross a team, touch money, anything without a rollback)
 - 🦒 Mascots shipped: `8`, and the twins insist they count as two
 
 **💬 Ask me about Mobile, AI agents running production, or why every app needs a mascot.**
